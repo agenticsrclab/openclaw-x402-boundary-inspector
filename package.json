@@ -8,7 +8,8 @@
   },
   "scripts": {
     "test": "node --test",
-    "smoke": "node ./bin/x402-boundary-inspector.js inspect ./examples/fixtures/x402 --json"
+    "smoke": "node ./bin/x402-boundary-inspector.js inspect ./examples/fixtures/x402 --json",
+    "release:check": "npm test && npm run smoke && npm pack --dry-run"
   },
   "files": [
     "bin",

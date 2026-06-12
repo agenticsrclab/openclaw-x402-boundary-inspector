@@ -28,7 +28,7 @@ keys, or certify seller quality.
 
 ## Current Status
 
-MVP implemented and tested locally.
+Local release candidate implemented and E2E tested.
 
 Public repo target:
 
