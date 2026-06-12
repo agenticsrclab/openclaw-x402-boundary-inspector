@@ -1,0 +1,21 @@
+{
+  "schema_version": "x402.manifest.v1",
+  "service_id": "demo.public-intel",
+  "listing_url": "../listing.json",
+  "sample_url": "../sample.json",
+  "challenge_url": "../challenge.json",
+  "network": "base",
+  "asset": "USDC",
+  "price": {
+    "amount": "0.01",
+    "currency": "USDC"
+  },
+  "pay_to": "0x0000000000000000000000000000000000000000",
+  "boundary": {
+    "listing_requires_payment": false,
+    "sample_requires_payment": false,
+    "paid_execution_requires_explicit_authorization": true,
+    "custody": false,
+    "signs_payments": false
+  }
+}

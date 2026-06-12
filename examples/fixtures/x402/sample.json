@@ -1,0 +1,9 @@
+{
+  "sample_type": "synthetic",
+  "content": {
+    "verdict": "sample",
+    "limitations": [
+      "Synthetic no-spend fixture."
+    ]
+  }
+}

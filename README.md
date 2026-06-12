@@ -51,3 +51,15 @@ The report should show:
 - It does not custody or sign wallet keys.
 - It does not certify that a seller is trustworthy.
 - It does not require TradeOS services.
+
+## Current CLI
+
+```bash
+npm test
+node ./bin/x402-boundary-inspector.js inspect ./examples/fixtures/x402 --json
+node ./bin/x402-boundary-inspector.js inspect https://example.com --json
+```
+
+The MVP supports local x402 fixture folders and public URLs. It only fetches or
+reads metadata, listings, samples, and unpaid challenge information. It never
+signs payment material or submits a paid call.

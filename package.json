@@ -1,0 +1,36 @@
+{
+  "name": "@agenticsrclab/openclaw-x402-boundary-inspector",
+  "version": "0.1.0",
+  "description": "Read-only x402 boundary inspector for catalogs, listings, samples, unpaid challenges, and no-spend payment safety checks.",
+  "type": "module",
+  "bin": {
+    "x402-boundary-inspector": "./bin/x402-boundary-inspector.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node ./bin/x402-boundary-inspector.js inspect ./examples/fixtures/x402 --json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples/fixtures",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "x402",
+    "openclaw",
+    "payments",
+    "agent-tools",
+    "marketplace",
+    "safety"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agenticsrclab/openclaw-x402-boundary-inspector.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

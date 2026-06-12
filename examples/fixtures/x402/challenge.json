@@ -1,0 +1,9 @@
+{
+  "status": 402,
+  "payment_required": true,
+  "network": "base",
+  "asset": "USDC",
+  "amount": "0.01",
+  "pay_to": "0x0000000000000000000000000000000000000000",
+  "message": "Synthetic unpaid challenge. Do not submit payment from this fixture."
+}
