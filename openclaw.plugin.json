@@ -1,0 +1,16 @@
+{
+  "name": "openclaw-x402-boundary-inspector",
+  "displayName": "x402 Boundary Inspector",
+  "version": "0.1.0",
+  "description": "Inspect x402 payment boundaries without spending funds.",
+  "tools": [
+    "x402_boundary_inspect",
+    "x402_boundary_markdown_report"
+  ],
+  "boundary": {
+    "custody": false,
+    "signsPayments": false,
+    "paidExecutionRequiresExplicitAuthorization": true,
+    "hiddenTelemetry": false
+  }
+}

@@ -14,9 +14,18 @@
     "bin",
     "src",
     "examples/fixtures",
+    "openclaw.plugin.json",
     "README.md",
     "LICENSE"
   ],
+  "openclaw": {
+    "extensions": [
+      "./src/openclaw-tools.js"
+    ],
+    "runtimeExtensions": [
+      "./src/openclaw-tools.js"
+    ]
+  },
   "keywords": [
     "x402",
     "openclaw",
